@@ -1,0 +1,36 @@
+name: cwp2shell-lab
+
+services:
+  cwsim-v18:
+    build: {context: ., dockerfile: Dockerfile}
+    image: cwp2shell-lab:1.8
+    container_name: cwsim-v18
+    ports: ["127.0.0.1:8080:8080", "127.0.0.1:2304:2304"]
+    environment:
+      CWSIM_HARDENED: "0"
+      CWSIM_API_HARDENED: "0"
+      CWSIM_SITEAUTH: "0"
+      CWSIM_DB_PASSWORD: "labpass123"
+      CWSIM_ROOT_FLAG: "CWSIM_ROOT_OK_V18"
+
+  cwsim-hardened:
+    image: cwp2shell-lab:1.8
+    container_name: cwsim-hardened
+    ports: ["127.0.0.1:8082:8080"]
+    environment:
+      CWSIM_HARDENED: "1"
+      CWSIM_API_HARDENED: "1"
+      CWSIM_SITEAUTH: "0"
+      CWSIM_DB_PASSWORD: "labpass123"
+      CWSIM_ROOT_FLAG: "CWSIM_ROOT_OK_HARDENED"
+
+  cwsim-crossauth:
+    image: cwp2shell-lab:1.8
+    container_name: cwsim-crossauth
+    ports: ["127.0.0.1:8083:8080"]
+    environment:
+      CWSIM_HARDENED: "0"
+      CWSIM_API_HARDENED: "0"
+      CWSIM_SITEAUTH: "1"
+      CWSIM_DB_PASSWORD: "labpass123"
+      CWSIM_ROOT_FLAG: "CWSIM_ROOT_OK_CROSSAUTH"

@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.pyo
+out.json
+*.json.query
+# never publish live scope or per-host evidence
+targets.txt
+targets.live.txt
+live-evidence/
