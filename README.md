@@ -149,6 +149,8 @@ in `CWP2SHELL-report.md` §Residual checklist.
 
 ---
 
+---
+
 <!-- muzan:foot -->
 <div align="center">
 
