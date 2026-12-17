@@ -7,7 +7,7 @@
 
 [![type](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=2400&pause=1200&color=B48EAD&center=true&vCenter=true&width=920&height=38&lines=root%20cause%20first%20%C2%B7%20prove%20it%20in%20the%20lab%20%C2%B7%20report%20the%20negative%20honestly)](#)
 
-[![status](https://img.shields.io/badge/status-lab-verified-A855F7?style=flat-square&labelColor=0a0007)](#) [![author](https://img.shields.io/badge/author-im0xfay-0a0007?style=flat-square&labelColor=6A0572)](https://github.com/im0xfay)
+[![status](https://img.shields.io/badge/status-lab--verified-A855F7?style=flat-square&labelColor=0a0007)](#) [![author](https://img.shields.io/badge/author-im0xfay-0a0007?style=flat-square&labelColor=6A0572)](https://github.com/im0xfay)
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0a0007,50:6A0572,100:0a0007&height=3&width=1000"/>
 
@@ -146,6 +146,8 @@ Live: 254 hosts sampled (250 + 4 partner), **0 pre-auth positives**, 13 confirme
 222 stopped at the account-name oracle, 2 hosts untestable (TLS stall). No RCE achieved live —
 the front door is closed on the sampled population, not a tool failure. Residual gaps are listed
 in `CWP2SHELL-report.md` §Residual checklist.
+
+---
 
 ---
 
