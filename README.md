@@ -1,3 +1,19 @@
+<!-- muzan:head -->
+<div align="center">
+
+<a href="https://github.com/im0xfay/CWP2SHELL">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0007,50:6A0572,100:2b0a3e&height=160&width=1200&section=header&text=CWP2SHELL&fontSize=44&fontColor=C084FC&fontAlignY=38&desc=Control%20Web%20Panel%20%3C%201.29%20%C2%B7%2010-CVE%20chain%3A%20unauth%20module%20dispatch%20-%3E%20hosting%20RCE%20-%3E%20loopback%20API%20-%3E%20root.%20A%E2%80%A6&descAlignY=62&descSize=16" alt="CWP2SHELL"/>
+</a>
+
+[![type](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=2400&pause=1200&color=B48EAD&center=true&vCenter=true&width=920&height=38&lines=root%20cause%20first%20%C2%B7%20prove%20it%20in%20the%20lab%20%C2%B7%20report%20the%20negative%20honestly)](#)
+
+[![status](https://img.shields.io/badge/status-lab-verified-A855F7?style=flat-square&labelColor=0a0007)](#) [![author](https://img.shields.io/badge/author-im0xfay-0a0007?style=flat-square&labelColor=6A0572)](https://github.com/im0xfay)
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0a0007,50:6A0572,100:0a0007&height=3&width=1000"/>
+
+</div>
+<!-- /muzan:head -->
+
 # CWP2SHELL
 
 Control Web Panel < 1.29 — 10-CVE chain: unauthenticated user-panel module dispatch
@@ -130,3 +146,15 @@ Live: 254 hosts sampled (250 + 4 partner), **0 pre-auth positives**, 13 confirme
 222 stopped at the account-name oracle, 2 hosts untestable (TLS stall). No RCE achieved live —
 the front door is closed on the sampled population, not a tool failure. Residual gaps are listed
 in `CWP2SHELL-report.md` §Residual checklist.
+
+---
+
+<!-- muzan:foot -->
+<div align="center">
+
+<a href="https://github.com/im0xfay"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:2b0a3e,50:6A0572,100:0a0007&height=105&width=1200&section=footer&text=%F0%9F%8E%B4%20%E2%80%A2%20im0xfay&fontSize=25&fontColor=C084FC&fontAlignY=62" alt="footer"/></a>
+
+<sub>All research is conducted under authorisation — own systems, isolated labs, or written engagement scope. Published tooling is for authorised security testing only.</sub>
+
+</div>
+<!-- /muzan:foot -->
